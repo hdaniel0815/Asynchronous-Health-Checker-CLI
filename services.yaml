@@ -1,0 +1,12 @@
+services:
+  - name: auth-service
+    url: http://localhost:8000/healthy
+    expected_status: 200
+
+  - name: payment-service
+    url: http://localhost:8000/unhealthy
+    expected_status: 200
+
+  - name: email-service
+    url: http://localhost:8000/slow
+    expected_status: 200
